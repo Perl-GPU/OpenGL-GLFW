@@ -464,7 +464,7 @@ our %EXPORT_TAGS = (
 
 our @EXPORT_OK = @{ $EXPORT_TAGS{all} };
 
-our $VERSION    = '0.0403';
+our $VERSION    = '0.0404';
 $VERSION =~ tr/_//d;
 our $XS_VERSION = $VERSION;
 
